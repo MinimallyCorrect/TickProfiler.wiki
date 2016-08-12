@@ -27,10 +27,14 @@ TickProfiler is a Minecraft Forge mod that helps server administrators find lag-
 
 e.g. /profile e 10 - Will run entity profiling for 10 seconds.
 
+***
+
 
 [dimension id] - Specifies which dimension the profiling will run in.
 
 e.g. /profile e 10 0 - Will run entity profiling for 10 seconds in dimension 0 (overworld).
+
+***
 
 
 [chunk] - Available for /profile c, Specifies which chunk to run entity profiling.
