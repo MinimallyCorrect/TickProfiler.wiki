@@ -3,13 +3,13 @@ TickProfiler is a Minecraft Forge mod that helps server administrators find lag-
 
 ## Basic Command Usage
 
-/profile - shows list of commands.
+/profile - Shows list of commands.
 
 /profile e - Runs entity profiling in all worlds for 30 seconds.
 
 /profile p - Runs packet profiling for 30 seconds.
 
-/profile u - Runs CPU utilisation profiling for 240 seconds.
+/profile u - Runs CPU utilization profiling for 240 seconds.
 
 /profile l - Runs lock contention profiling for 240 seconds.
 
@@ -37,5 +37,5 @@ e.g. /profile e 10 0 - Will run entity profiling for 10 seconds in dimension 0 (
 
 e.g. /profile c 1 1 10 0 - Will run entity profiling in chunk 1,1 for 10 seconds in the overworld.
 
-Hint - You can find the chunk coordinates by dividing your minecraft coordinates by 16 (round down to a whole number).
+Hint - You can find the chunk coordinates by dividing your Minecraft coordinates by 16 (round down to a whole number).
 
